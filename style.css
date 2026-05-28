@@ -1,0 +1,60 @@
+/* General page style with animated background */
+body {
+  background: linear-gradient(270deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee, #ffcc00, #00ffcc, #ff0066);
+  background-size: 1400% 1400%; /* make gradient big enough to animate */
+  animation: rainbowShift 20s ease infinite; /* animate background */
+  color: #222;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Keyframes for background animation */
+@keyframes rainbowShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Heading */
+h1 {
+  color: #fff;
+  text-shadow: 2px 2px #000;
+}
+
+/* Scoreboard */
+#scoreboard {
+  font-size: 20px;
+  margin: 15px 0;
+  color: #00ff99;
+  font-weight: bold;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(45deg, #00ffcc, #00ccff);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #ff6600, #ffcc00);
+  transform: scale(1.1);
+}
+
+/* Game area with glow */
+#gameArea {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 12px;
+  min-height: 150px;
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #00ffff;
+}
